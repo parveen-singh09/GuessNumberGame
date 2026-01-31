@@ -1,0 +1,19 @@
+body{
+    margin : 110px;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    background : linear-gradient(to top right, rgb(243, 189, 189), rgb(116, 116, 240))
+}
+
+.guessfield{
+    width : 200px;
+    height : 25px;
+    border : 1.5px solid rgb(1, 1, 1);
+    border-radius : 4px;
+}
+#submit{
+    height : 30px; 
+    width : 100px; 
+   
+}

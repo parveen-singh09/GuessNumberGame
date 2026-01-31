@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href = "style.css"/>
+    <title>Document</title>
+</head>
+<body>
+    <div id = "wrap">
+        <h1>NUMBER GUESSING GAME</h1>
+        <p>Try And Guess A Number Between 1 and 100</p>
+        <p>You Have Only 10 Attempts To Guess </p>
+        <br>
+        <form class = "form">
+            <label2 for ="guessfield" id = "guess">Guess A Number</label>
+                <br>
+            <input type="text" id = "guessfield" class="guessfield">
+            <input type = "submit" id = "subt" value = "submit guess" class = "guessSubmit">
+        </form>
+        <div class = "result">
+            <p>Previous Guesses : <span class = "guesses"></span></p>
+            <p>Guesses Remaining : <span class = "LastResult">10</span></p>
+            <p class = "loworhigh"></p>
+        </div>
+    </div>
+    <script src = "index.js"></script>
+</body>
+</html>
